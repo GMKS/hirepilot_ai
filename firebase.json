@@ -1,0 +1,28 @@
+{
+    "flutter":  {
+                    "platforms":  {
+                                      "android":  {
+                                                      "default":  {
+                                                                      "projectId":  "hirepilot-c822b",
+                                                                      "appId":  "1:1046968591039:android:d2fe415e73affc1e59dc0a",
+                                                                      "fileOutput":  "android/app/google-services.json"
+                                                                  }
+                                                  },
+                                      "dart":  {
+                                                   "lib/firebase_options.dart":  {
+                                                                                     "projectId":  "hirepilot-c822b",
+                                                                                     "configurations":  {
+                                                                                                            "android":  "1:1046968591039:android:d2fe415e73affc1e59dc0a",
+                                                                                                            "web":  "1:1046968591039:web:56cafcb66022568959dc0a"
+                                                                                                        }
+                                                                                 }
+                                               }
+                                  }
+                },
+    "firestore":  {
+                      "rules":  "firestore.rules"
+                  },
+    "storage":  {
+                    "rules":  "storage.rules"
+                  }
+}

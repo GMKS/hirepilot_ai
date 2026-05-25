@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1046968591039",
+    "project_id": "hirepilot-c822b",
+    "storage_bucket": "hirepilot-c822b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046968591039:android:d2fe415e73affc1e59dc0a",
+        "android_client_info": {
+          "package_name": "com.hirepilot.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1046968591039-27ga5fb97kid96bkqiosogjdiipvebnb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hirepilot.ai",
+            "certificate_hash": "f69b7b78b2ae1fb9de40db65ea3e71e81d3cfcd1"
+          }
+        },
+        {
+          "client_id": "1046968591039-8ag6lnqs90h0kr8ci2c6c7vssj0t9t51.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQKJnTgPIHeu7maYCEBC6PQjov6wsVe24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1046968591039-8ag6lnqs90h0kr8ci2c6c7vssj0t9t51.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
